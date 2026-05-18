@@ -1,0 +1,31 @@
+{
+  "name": "spikerz-cypress-typescript",
+  "version": "1.0.0",
+  "description": "Cypress test for adding social accounts to Spikerz.",
+  "type": "module",
+  "main": "src/server.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node src/server.ts",
+    "dev": "tsx src/server.ts",
+    "cypress": "npm run cypress:run",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run --spec cypress/e2e/add-youtube-account.cy.ts --browser chrome",
+    "automation:run": "npm run cypress:run",
+    "test": "npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.8.0",
+    "cypress": "^15.15.0",
+    "dotenv": "^16.4.1",
+    "tsx": "^4.22.0",
+    "typescript": "^6.0.3"
+  }
+}
