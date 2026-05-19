@@ -48,7 +48,7 @@ export function runAutomation(options: AutomationOptions = {}): Promise<Automati
     'cypress',
     'run',
     '--spec',
-    'cypress/e2e/yt-platform-link.cy.ts',
+    'cypress/e2e/connect-to-youtube.cy.ts',
     '--browser',
     browser,
   ];
